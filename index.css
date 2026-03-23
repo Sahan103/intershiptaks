@@ -1,0 +1,18 @@
+#h1tag{
+    background-color: red;
+}
+.tag{
+    background-color: blue;
+}
+h3,h4{
+    background-color: yellow;
+}
+p::after{
+    content: " hyyyyy";
+}
+div::first-letter{
+    color: red;
+}
+li::marker{
+    content: "@";
+}

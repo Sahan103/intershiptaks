@@ -1,0 +1,12 @@
+#happy::marker{
+    content: "😊";
+}
+#angry::marker{
+    content: "😠";
+}
+#sad::marker{
+    content: "😢";
+}
+p::first-line{
+    background-color: blue;
+}

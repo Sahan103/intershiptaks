@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            border: 2px solid;
+        }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+    <button id="RED">RED</button>
+    <button id="BLUE">BLUE</button>
+    <button ID="GREEN">GREEN</button>
+    <script>
+        let div=document.querySelector("div");
+        let btn1=document.querySelector("#RED");
+        btn1.onclick=()=>{
+            div.style.backgroundColor="red"
+        }
+        let btn2=document.querySelector("#BLUE");
+        btn2.onclick=()=>{
+            div.style.backgroundColor="blue"
+        }
+        let btn3=document.querySelector("#GREEN");
+        btn3.onclick=()=>{
+            div.style.backgroundColor="green"
+        }
+    </script>
+</body>
+</html>

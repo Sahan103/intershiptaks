@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h1tag">Hello!</h1>
+    <button id="button1">RED</button>
+    <button id="button2">BLUE</button>
+    <button id="button3">GREEN</button>
+    <script>
+        let h1 = document.querySelector("#h1tag");
+        let btn1 = document.querySelector("#button1");
+        let btn2 = document.querySelector("#button2");
+        let btn3 = document.querySelector("#button3");
+
+        btn1.onclick = () => {
+            h1.style.color = "red";
+        };
+        btn2.onclick = () => {
+            h1.style.color = "blue";
+        };
+        btn3.onclick = () => {
+            h1.style.color = "green";
+        };
+    </script>
+</body>
+</html>
