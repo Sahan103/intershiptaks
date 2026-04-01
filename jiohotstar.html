@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JioHotstar Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { 
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #040404; color: #fff;
+     }
+    .navbar { 
+        background-color: #000;
+        color: #fff; display: flex;
+        align-items: center; 
+        justify-content: space-between;
+        padding: 0 16px; 
+        height: 70px; 
+    }
+    .navbar .brand { 
+        display: flex; 
+        align-items: center; 
+        gap: 12px; 
+    }
+    .navbar .brand img { 
+        height: 40px; 
+    }
+    .navbar nav ul { 
+        margin: 0;
+        padding: 0; 
+        list-style: none; 
+        display: flex; 
+        align-items: center; 
+        gap: 18px;
+    }
+    .navbar nav li { 
+        color: #fff; 
+        cursor: pointer; 
+        font-weight: 600; 
+        letter-spacing: .6px; 
+    }
+    .navbar nav li:hover { 
+        color: #f5c518; 
+    }
+    .navbar .search { 
+        display: flex; 
+        align-items: center; 
+        gap: 6px;
+    }
+    .navbar .search input { 
+        border: 1px solid #333; 
+        border-radius: 4px; 
+        background: #111; 
+        color: #fff; 
+        padding: 6px 10px; 
+        width: 180px; 
+    }
+    .navbar .search input::placeholder { 
+        color: #bbb; 
+    }
+    .category-heading { 
+        margin-top: 2rem; 
+        margin-bottom: 1rem; 
+    }
+    .card img { 
+        height: 180px; 
+        object-fit: cover; 
+    }
+    .btn-watch { 
+        background: #f5c518; 
+        color: #000; 
+        font-weight: 600; 
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <img src="./JioHotstar-Logo-Vertical-Black-2025-removebg-preview.png" alt="Jio Hotstar" />
+      <strong>Jio Hotstar</strong>
+    </div>
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li>TV Shows</li>
+        <li>Movies</li>
+        <li>Web Series</li>
+      </ul>
+    </nav>
+    <div class="search">
+      <input type="search" placeholder="Search" />
+      <button style="background:#f5c518;border:none;padding:7px 12px;border-radius:4px;cursor:pointer;">Search</button>
+    </div>
+  </header>
+
+  <main class="container mt-4">
+    <section>
+      <h3 class="category-heading">Movies</h3>
+      <div class="row g-3">
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://images.financialexpressdigital.com/2026/04/dhurandhar-2-box-office-collection-day14.jpg" class="card-img-top" alt="Movie 1">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">DHURANDHAR-2</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00490658-rbvkpgylat-landscape.jpg" class="card-img-top" alt="Movie 2">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">LOVE MOCKTAIL-3</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://www.keralatv.in/media/2025/09/Aadu-3-Movie-Poster.jpg" class="card-img-top" alt="Movie 3">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">ADU-3</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00476257-zqglhpbkfw-landscape.jpg" class="card-img-top" alt="Movie 4">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">PRAKAMBANAM</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="category-heading">LIVE SHOWS</h3>
+      <div class="row g-3">
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://www.iplcricketmatch.com/wp-content/uploads/2025/09/IND-VS-PAK-Final-Asia-Cup-860x491.jpg" class="card-img-top" alt="LIVE SHOW 1">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">IND VS PAK</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://img-cdn.publive.online/fit-in/1200x675/crictoday/media/media_files/wp-content/uploads/2025/03/virat-vs-csk.webp" class="card-img-top" alt="TV Show 2">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">CSK VS RCB</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://img.republicworld.com/all_images/gujarat-titans-vs-mumbai-indians-eliminator-1748602897122-16_9.webp" class="card-img-top" alt="TV Show 3">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">GT VS MI</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="category-heading">Web Series</h3>
+      <div class="row g-3">
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://i.ytimg.com/vi/DbLurbG7qeA/maxresdefault.jpg" class="card-img-top" alt="Web Series 1">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">SPILTVILLA-X6</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://news24online.com/wp-content/uploads/2024/12/mismatched.jpg" class="card-img-top" alt="Web Series 2">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">MISSMATCHED-3</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-sm-4 col-md-3">
+          <div class="card bg-dark text-white border-0">
+            <img src="https://d229kpbsb5jevy.cloudfront.net/sony4/videoasset_images/gullak4_3_landscape_thumb.jpg" class="card-img-top" alt="Web Series 3">
+            <div class="card-body p-2">
+              <h6 class="card-title mb-2">GULLAK-4</h6>
+              <button class="btn btn-watch w-100 btn-sm">Watch Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
